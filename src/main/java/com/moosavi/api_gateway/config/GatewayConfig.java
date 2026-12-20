@@ -14,11 +14,11 @@ public class GatewayConfig {
 
                 .route("product-service", r -> r
                         .path("/api/products", "/api/products/**")
-                        .uri("http://localhost:8080"))
+                        .uri("lb://PRODUCTSERVICE"))
 
                 .route("order-service", r -> r
                         .path("/api/orders", "/api/orders/**")
-                        .uri("http://localhost:8081"))
+                        .uri("lb://ORDER-SERVICE"))
 
                 .build();
     }
