@@ -14,7 +14,7 @@ public class GatewayConfig {
 
                 .route("product-service", r -> r
                         .path("/api/products", "/api/products/**")
-                        .uri("lb://PRODUCTSERVICE"))
+                        .uri("lb://PRODUCT-SERVICE"))
 
                 .route("order-service", r -> r
                         .path("/api/orders", "/api/orders/**")
